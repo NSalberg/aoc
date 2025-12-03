@@ -21,17 +21,17 @@ pub fn bufferedPrint() !void {
     const stdout = &stdout_writer.interface;
 
     const gpa = std.heap.page_allocator;
-    const d1p1 = try day1.part1(gpa, "inputs/1.txt");
-    const d1p2 = try day1.part2(gpa, "inputs/1.txt");
+    // const d1p1 = try day1.part1(gpa, "inputs/1.txt");
+    // const d1p2 = try day1.part2(gpa, "inputs/1.txt");
 
-    try stdout.print("d1 p1: {}\n", .{d1p1});
-    try stdout.print("d1 p2: {}\n", .{d1p2});
+    // try stdout.print("d1 p1: {}\n", .{d1p1});
+    // try stdout.print("d1 p2: {}\n", .{d1p2});
 
     const d2p1 = try day2.part1(gpa, "inputs/2.txt");
-    // const d2p2 = try day2.part2(gpa, "inputs/2.txt");
+    const d2p2 = try day2.part2(gpa, "inputs/2.txt");
 
     try stdout.print("d2 p1: {}\n", .{d2p1});
-    // try stdout.print("d2 p2: {}\n", .{d2p2});
+    try stdout.print("d2 p2: {}\n", .{d2p2});
     //
     // const d3p1 = try day3.part1(gpa, "inputs/3.txt");
     // const d3p2 = try day3.part2(gpa, "inputs/3.txt");
