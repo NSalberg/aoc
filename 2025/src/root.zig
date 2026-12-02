@@ -3,7 +3,7 @@ const std = @import("std");
 
 const day1 = @import("1.zig");
 const day2 = @import("2.zig");
-// const day3 = @import("3.zig");
+const day3 = @import("3.zig");
 // const day4 = @import("4.zig");
 //
 // could I define an enum instead and switch on day?
@@ -33,10 +33,10 @@ pub fn bufferedPrint() !void {
     try stdout.print("d2 p1: {}\n", .{d2p1});
     try stdout.print("d2 p2: {}\n", .{d2p2});
     //
-    // const d3p1 = try day3.part1(gpa, "inputs/3.txt");
+    const d3p1 = try day3.part1(gpa, "inputs/3.txt");
     // const d3p2 = try day3.part2(gpa, "inputs/3.txt");
     //
-    // try stdout.print("d3 p1: {}\n", .{d3p1});
+    try stdout.print("d3 p1: {}\n", .{d3p1});
     // try stdout.print("d3 p2: {}\n", .{d3p2});
     //
     // const d4p1 = try day4.part1(gpa, "inputs/4.txt");
